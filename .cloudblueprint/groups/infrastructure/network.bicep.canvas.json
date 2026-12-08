@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "resources": [
+    {
+      "id": "storageAccount",
+      "module": "avm/res/storage/storage-account",
+      "version": "0.33.3",
+      "deploymentName": "storageAccount",
+      "position": {
+        "x": 80,
+        "y": 80
+      },
+      "params": {
+        "name": {
+          "mode": "value",
+          "value": "stacc8f3k2d91"
+        },
+        "location": {
+          "mode": "value",
+          "value": "australiaeast"
+        }
+      },
+      "outputs": [
+        {
+          "name": "resourceId",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "links": [],
+  "customCode": "",
+  "parameterSets": [
+    {
+      "id": "default",
+      "name": "default",
+      "values": {}
+    }
+  ],
+  "generatedHash": "00695a685e66b32b5fb458b1644f1118a1f8678002d299b26a207428b18ef4c9",
+  "parameterHashes": {
+    "default": "fdd031b5d1fd19694287d65297bbc9d5020f1497723932782a59d736ec9e5c6b"
+  }
+}
